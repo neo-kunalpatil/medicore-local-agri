@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Crop Prediction</title>
+  </head>
+  <body>
+    <h1>Crop Prediction</h1>
+    <form method="post" action="/predict">
+      <label>N: <input name="N" value="90"/></label><br/>
+      <label>P: <input name="P" value="40"/></label><br/>
+      <label>K: <input name="K" value="40"/></label><br/>
+      <label>Temperature: <input name="temperature" value="20"/></label><br/>
+      <label>Humidity: <input name="humidity" value="80"/></label><br/>
+      <label>pH: <input name="ph" value="6.5"/></label><br/>
+      <label>Rainfall: <input name="rainfall" value="200"/></label><br/>
+      <button type="submit">Predict</button>
+    </form>
+  </body>
+</html>
